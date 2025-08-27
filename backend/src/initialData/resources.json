@@ -1,8 +1,10 @@
 [
-  { "id": 1, "name": "Peter" },
-  { "id": 2, "name": "Kate" },
-  { "id": 3, "name": "Winston" },
-  { "id": 4, "name": "Joshua" },
-  { "id": 5, "name": "James" },
-  { "id": 6, "name": "Leanne" }
+  { "id": 1, "name": "Peter", "image": "peter" },
+  { "id": 2, "name": "Kate", "image": "kate" },
+  { "id": 3, "name": "Winston", "image": "winston" },
+  { "id": 4, "name": "Joshua", "image": "joshua" },
+  { "id": 5, "name": "James", "image": "james" },
+  { "id": 6, "name": "Leanne", "image": "leanne" },
+  { "id": 7, "name": "Jacob", "image": "jacob" },
+  { "id": 8, "name": "Madison", "image": "madison" }
 ]

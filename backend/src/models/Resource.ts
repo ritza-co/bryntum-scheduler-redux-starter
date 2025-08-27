@@ -24,6 +24,10 @@ const Resource = sequelize.define<ResourceSequelizeModel>(
         readOnly : {
             type         : DataTypes.BOOLEAN,
             defaultValue : false
+        },
+        image : {
+            type         : DataTypes.STRING,
+            defaultValue : null
         }
     },
     {

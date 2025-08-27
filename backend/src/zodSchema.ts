@@ -25,7 +25,8 @@ export const ResourceSchema = z.object({
     id         : z.number(),
     name       : z.string(),
     eventColor : z.string().optional(),
-    readOnly   : z.boolean().optional()
+    readOnly   : z.boolean().optional(),
+    image      : z.string().optional()
 });
 
 export const AssignmentSchema = z.object({
