@@ -1,14 +1,14 @@
-# Create a Bryntum Scheduler Pro using React, Redux, Express, Sequelize, and SQLite
+# Create a Bryntum Scheduler using React, Redux, Express, Sequelize, and SQLite
 
 This starter template is an npm workspaces TypeScript monorepo that contains a React client app and an Express server app. The client uses [Vite](https://vite.dev/), which is a development server and bundler. The server uses Express, [Sequelize ORM](https://sequelize.org/), and SQLite. 
 
 ## Code added to the server app to create and populate a local SQLite database
 
-The following code was added for creating a local SQLite database populated with example Bryntum Scheduler Pro data:
+The following code was added for creating a local SQLite database populated with example Bryntum Scheduler data:
 
 - **Sequelize instantiation code** (`backend/src/config/database.ts`): Code to create a Sequelize instance that uses a local SQLite database, stored as a `database.sqlite3` file in the `backend` folder.
 - **Example data** (`backend/src/initialData`): Example JSON data for events, resources, and assignments. This data is used to populate the database.
-- **Sequelize data models** (`backend/src/models`): Sequelize models to define the structure of the Bryntum Scheduler Pro database tables.
+- **Sequelize data models** (`backend/src/models`): Sequelize models to define the structure of the Bryntum Scheduler database tables.
 - **Database seeding script** (`backend/src/addExampleData.ts`): A Node.js script that uses Sequelize to create a local SQLite database and populate it with the example data.
 
 The following npm packages were added:
@@ -28,7 +28,7 @@ npm install-all
 
 ## Create and populate a local SQLite database
 
-Create and populate a local SQLite database with the example Scheduler Pro data in `backend/src/initialData` by running the `addExampleData.ts` script:
+Create and populate a local SQLite database with the example Scheduler data in `backend/src/initialData` by running the `addExampleData.ts` script:
 
 ```sh
 npm run seed
