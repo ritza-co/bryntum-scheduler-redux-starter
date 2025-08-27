@@ -70,6 +70,9 @@ app.get('/api/load', async(req, res) => {
                             cleaned[key] = [];
                         }
                     }
+                    else if (key === 'resizable') {
+                        cleaned[key] = value === 1 ? true : false;
+                    }
                     else {
                         cleaned[key] = value;
                     }

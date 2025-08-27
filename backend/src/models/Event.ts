@@ -30,7 +30,7 @@ const Event = sequelize.define<EventSequelizeModel>(
             defaultValue : true
         },
         resizable : {
-            type         : DataTypes.STRING,
+            type         : DataTypes.BOOLEAN,
             defaultValue : true
         },
         allDay : {
