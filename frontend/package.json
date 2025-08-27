@@ -10,6 +10,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@bryntum/schedulerpro": "^6.3.1",
+    "@bryntum/schedulerpro-react": "^6.3.1",
     "@eslint/js": "^9.34.0",
     "eslint": "^9.34.0",
     "eslint-plugin-react-hooks": "^5.2.0",

@@ -1,9 +1,10 @@
 import './App.css';
+import SchedulerComponent from './components/Scheduler';
 
 function App() {
 
     return  (
-        <div>App component</div>
+        <SchedulerComponent />
     );
 }
 
