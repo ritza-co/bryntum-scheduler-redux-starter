@@ -1,5 +1,5 @@
 {
-  "name": "bryntum-schedulerpro-react-redux-frontend",
+  "name": "bryntum-scheduler-react-redux-frontend",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -10,15 +10,17 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@bryntum/schedulerpro": "^6.3.1",
-    "@bryntum/schedulerpro-react": "^6.3.1",
+    "@bryntum/scheduler": "^6.3.1",
+    "@bryntum/scheduler-react": "^6.3.1",
     "@eslint/js": "^9.34.0",
+    "@reduxjs/toolkit": "^2.8.2",
     "eslint": "^9.34.0",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.20",
     "globals": "^16.3.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1",
+    "react-redux": "^9.2.0",
     "typescript-eslint": "^8.41.0"
   },
   "devDependencies": {

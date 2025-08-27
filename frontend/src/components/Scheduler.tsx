@@ -1,10 +1,10 @@
-import {
-    // useEffect, useMemo,
-    useRef } from 'react';
-import { BryntumSchedulerPro } from '@bryntum/schedulerpro-react';
-// import { ResourceModel, EventModel, AssignmentModel, Grid, Store, Model } from '@bryntum/schedulerpro';
-import { schedulerproConfig } from '../schedulerproConfig.ts';
-// import { dataApi, useSyncDataMutation } from '../services/data.ts';
+import { useMemo, useRef } from 'react';
+import { BryntumScheduler } from '@bryntum/scheduler-react';
+// import { ResourceModel, EventModel, AssignmentModel, Grid, Store, Model } from '@bryntum/scheduler';
+import { schedulerConfig } from '../schedulerConfig.ts';
+import { dataApi
+    // useSyncDataMutation
+} from '../services/data.ts';
 
 
 // type SyncData = {
@@ -40,25 +40,19 @@ import { schedulerproConfig } from '../schedulerproConfig.ts';
 
 export default function SchedulerComponent() {
 
-    const schedulerRef = useRef<BryntumSchedulerPro>(null);
+    const schedulerRef = useRef<BryntumScheduler>(null);
 
     // const disableCreate = false;
 
     // // RTK Query will automatically fetch data on mount, re-fetch when parameters change, provide {data, isLoading} values in the result, and re-render the component as those values change:
-    // const [trigger, { data, isLoading, isError, isUninitialized }] =
-    //     dataApi.useLazyGetDataByNameQuery();
+    const { data, isLoading, isError, isUninitialized } = dataApi.useGetDataQuery(undefined);
 
     // const [syncDataMutation] = useSyncDataMutation();
 
-    // // Memoize data to ensure React detects changes
-    // const events = useMemo(() => data?.events || [], [data?.events]);
-    // const resources = useMemo(() => data?.resources || [], [data?.resources]);
-    // const assignments = useMemo(() => data?.assignments || [], [data?.assignments]);
-
-    // // Triggers loading dataset.
-    // useEffect(() => {
-    //     trigger(undefined);
-    // }, [trigger]);
+    // Memoize data to ensure React detects changes
+    const events = useMemo(() => data?.events || [], [data?.events]);
+    const resources = useMemo(() => data?.resources || [], [data?.resources]);
+    const assignments = useMemo(() => data?.assignments || [], [data?.assignments]);
 
     // function onBeforeDragCreate() {
     //     disableCreate = true;
@@ -249,31 +243,31 @@ export default function SchedulerComponent() {
     //     }
     // };
 
-    // // Render status messages if data is not (yet) available
-    // if (isUninitialized) {
-    //     return <h2 style={{ margin : 'auto' }}>Not started.</h2>;
-    // }
-    // if (isLoading) {
-    //     return <h2 style={{ margin : 'auto' }}>Loading...</h2>;
-    // }
-    // if (isError) {
-    //     return (
-    //         <h2 style={{ margin : 'auto' }}>
-    //             There was an error loading the data.
-    //         </h2>
-    //     );
-    // }
+    // Render status messages if data is not (yet) available
+    if (isUninitialized) {
+        return <h2 style={{ margin : 'auto' }}>Not started.</h2>;
+    }
+    if (isLoading) {
+        return <h2 style={{ margin : 'auto' }}>Loading...</h2>;
+    }
+    if (isError) {
+        return (
+            <h2 style={{ margin : 'auto' }}>
+                There was an error loading the data.
+            </h2>
+        );
+    }
 
     return (
-        <BryntumSchedulerPro
+        <BryntumScheduler
             ref={schedulerRef}
-            // events={events}
-            // assignments={assignments}
-            // resources={resources}
+            events={events}
+            assignments={assignments}
+            resources={resources}
             // onDataChange={syncData}
             // onBeforeDragCreate={onBeforeDragCreate}
             // onAfterDragCreate={onAfterDragCreate}
-            {...schedulerproConfig}
+            {...schedulerConfig}
         />
     );
 }
