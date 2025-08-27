@@ -1,7 +1,7 @@
 {
   "name": "bryntum-scheduler-react-redux",
   "version": "1.0.0",
-  "description": "How to use the React Bryntum Scheduler Pro with Redux",
+  "description": "How to use the React Bryntum Scheduler with Redux",
   "workspaces": [
     "backend",
     "frontend"
